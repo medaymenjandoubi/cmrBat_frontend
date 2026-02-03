@@ -3,49 +3,27 @@ import noOrdersAnimation from "./animations/noOrders.json";
 import emptyWishlistAnimation from "./animations/emptyWishlist.json";
 import notFoundPageAnimation from "./animations/notFoundPage.json";
 import loadingAnimation from "./animations/loading.json";
-import architecte from "./images/architecte.jpg";
-import carrelage from "./images/carrelage.jpg";
-import appartRenovation from "./images/appartRenovation.jpg";
 import discuPlan from "./images/discuPlan.jpg";
-import interieuSol from "./images/interieurSol.jpg";
-import mesureBois from "./images/mesureBois.jpg";
+import aboutus from "./images/aboutUs.jpg";
 import nettoyageChantier from "./images/nettoyageChantier.jpg";
-import peinture from "./images/peinture.jpg";
-import peintureOrange from "./images/peintureOrange.jpg";
+import maconnerie from "./images/maconnerie.webp";
 import planTravail from "./images/planTravail.jpg";
-import projetArchitectural from "./images/projetArchitectural.jpg";
-import renovationSol from "./images/renovationSol.jpg";
-import trorroir from "./images/trottoir-en-bois.jpg";
-import vueLateraleProjet from "./images/vueLateraleProjet.jpg";
-import forgotPass from "./images/forgotPass.png";
-import login from "./images/login.png";
-import signup from "./images/signup.png";
+import terrassement from "./images/terrassement.jpg";
 import logo from "./images/logo.png";
 import maçon from "./images/maçon.jpg";
 import chantier from "./images/chantier.jpg";
-import architecture from "./images/architecture.jpg";
+import amenagement from "./images/amenagement.png"
 export {
-  forgotPass,
+  amenagement,
   maçon,
   chantier,
-  architecture,
-  login,
-  signup,
   logo,
-  vueLateraleProjet,
-  trorroir,
-  renovationSol,
-  projetArchitectural,
+  terrassement,
   planTravail,
-  peintureOrange,
-  peinture,
+  maconnerie,
   nettoyageChantier,
-  mesureBois,
-  interieuSol,
+  aboutus,
   discuPlan,
-  appartRenovation,
-  carrelage,
-  architecte,
   orderSuccessAnimation,
   noOrdersAnimation,
   emptyWishlistAnimation,

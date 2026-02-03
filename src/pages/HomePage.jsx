@@ -1,10 +1,9 @@
 import React from "react";
-import { Box, Container, Typography, Grid, Button, Card } from "@mui/material";
+import { Box, Container, Typography, Grid, Button} from "@mui/material";
 import { useNavigate } from "react-router-dom";
 import { Navbar } from "../features/navigation/components/Navbar";
 import { Footer } from "../features/footer/Footer";
 import { motion } from "framer-motion";
-import CountUp from "react-countup";
 import { chantier } from "../assets";
 
 /* ===== PALETTE ===== */

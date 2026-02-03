@@ -1,7 +1,6 @@
 import { LoadingButton } from "@mui/lab";
 import {
   Button,
-  Paper,
   Stack,
   TextField,
   Typography,
@@ -13,7 +12,6 @@ import { useForm } from "react-hook-form";
 import { useDispatch, useSelector } from "react-redux";
 import {
   deleteAddressByIdAsync,
-  selectAddressErrors,
   selectAddressStatus,
   updateAddressByIdAsync,
 } from "../AddressSlice";
@@ -33,14 +31,11 @@ export const Address = ({
   const {
     register,
     handleSubmit,
-    watch,
     reset,
     formState: { errors },
   } = useForm();
   const [edit, setEdit] = useState(false);
-  const [open, setOpen] = useState(false);
   const status = useSelector(selectAddressStatus);
-  const error = useSelector(selectAddressErrors);
 
   const is480 = useMediaQuery(theme.breakpoints.down(480));
 

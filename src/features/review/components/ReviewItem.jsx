@@ -11,13 +11,12 @@ import {
   useMediaQuery,
   useTheme,
 } from "@mui/material";
-import React, { useEffect, useState } from "react";
+import React, { useState } from "react";
 import MoreVertIcon from "@mui/icons-material/MoreVert";
 import { useDispatch, useSelector } from "react-redux";
 import { selectLoggedInUser } from "../../auth/AuthSlice";
 import {
   deleteReviewByIdAsync,
-  selectReviewStatus,
   updateReviewByIdAsync,
 } from "../ReviewSlice";
 import { useForm } from "react-hook-form";

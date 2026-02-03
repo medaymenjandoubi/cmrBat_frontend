@@ -9,7 +9,7 @@ import {
 } from "@mui/material";
 import React, { useEffect, useState } from "react";
 import { useDispatch, useSelector } from "react-redux";
-import { Link, useNavigate } from "react-router-dom";
+import { Link} from "react-router-dom";
 import { ProductCard } from "../../products/components/ProductCard";
 import { ITEMS_PER_PAGE } from "../../../constants";
 import {
@@ -19,11 +19,9 @@ import {
   selectProducts,
   selectProductTotalResults,
 } from "../../products/ProductSlice";
-import { selectCategories } from "../../categories/CategoriesSlice";
-import { selectBrands } from "../../brands/BrandSlice";
+
 
 export const AdminDashBoard = () => {
-  const navigate = useNavigate();
   const dispatch = useDispatch();
   const theme = useTheme();
   const isMobile = useMediaQuery(theme.breakpoints.down(600));

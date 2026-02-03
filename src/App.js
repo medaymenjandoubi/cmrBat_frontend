@@ -16,21 +16,15 @@ import { useAuthCheck } from "./hooks/useAuth/useAuthCheck";
 import { useFetchLoggedInUserDetails } from "./hooks/useAuth/useFetchLoggedInUserDetails";
 import {
   AddProductPage,
-  AdminOrdersPage,
-  CartPage,
-  CheckoutPage,
   ForgotPasswordPage,
   HomePage,
   LoginPage,
-  OrderSuccessPage,
   OtpVerificationPage,
   ProductDetailsPage,
   ProductUpdatePage,
   ResetPasswordPage,
   SignupPage,
-  UserOrdersPage,
   UserProfilePage,
-  WishlistPage,
 } from "./pages";
 import { AdminDashboardPage } from "./pages/AdminDashboardPage";
 import { NotFoundPage } from "./pages/NotFoundPage";
@@ -38,12 +32,9 @@ import { GeneralConditionsVentes } from "./pages/GeneralConditions";
 import { Contact } from "./pages/Contact";
 import { About } from "./pages/About";
 import { Services } from "./pages/Services";
-import { DemanderDevis } from "./pages/DemanderDevis";
 import { UseGeneralConditions } from "./pages/UseGeneralConditions";
 import { Politiques } from "./pages/Politiques";
-import { Realisations } from "./pages/Realisations";
 import { Blogs } from "./pages/Blogs";
-import { Partenariat } from "./pages/PartenariatPage";
 import { CentreAssistance } from "./pages/CentreAssistance";
 import { MentionsLegales } from "./features/conditions/MentionsLegales";
 
@@ -79,14 +70,10 @@ function App() {
         <Route path="/conditionsUtilisation" element={<UseGeneralConditions />} />
         <Route path="/politiquesConfidentialité" element={<Politiques />} />
         <Route path="/MentionsLegales" element={<MentionsLegales />} />
-
         <Route path="/contact" element={<Contact />} />
         <Route path="/about" element={<About />} />
         <Route path="/services" element={<Services />} />
-        <Route path="/realisations" element={<Realisations />} />
         <Route path="/blog" element={<Blogs />} />
-        <Route path="/demanderDevis" element={<DemanderDevis />} />
-        <Route path="/partenariats" element={<Partenariat />} />
         <Route path="/centreAssistance" element={<CentreAssistance />} />
 
         <Route

@@ -5,11 +5,11 @@ import { motion } from "framer-motion";
 import { useNavigate } from "react-router-dom";
 
 import {
-  architecture,
+  amenagement,
+  maconnerie,
   maçon,
-  peintureOrange,
   planTravail,
-  trorroir,
+  terrassement,
 } from "../../assets"; // your images
 
 const palette = {
@@ -32,7 +32,7 @@ const services = [
       "Chapes, dallages et planchers",
       "Enduits traditionnels et techniques",
     ],
-    image: peintureOrange,
+    image: maconnerie,
   },
   {
     title: "Rénovation structurelle",
@@ -54,7 +54,7 @@ const services = [
       "Préparation de terrain et viabilisation",
       "Mise à niveau et terrassement fin",
     ],
-    image: trorroir,
+    image: terrassement,
   },
   {
     title: "Aménagements extérieurs",
@@ -65,7 +65,7 @@ const services = [
       "Abris de jardin, garages et annexes",
       "Bassins, fontaines et éléments décoratifs",
     ],
-    image: architecture,
+    image: amenagement,
   },
 ];
 

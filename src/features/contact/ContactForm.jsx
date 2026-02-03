@@ -149,7 +149,7 @@ export const ContactForm = () => {
                 title: "Voix directe",
                 content: ["Téléphone :", "Lundi - Vendredi, 8h-18h", "Rappel sous 2h max"],
               },
-              { title: "Courrier électronique", content: ["Email :", "Réponse garantie sous 24h"] },
+              { title: "Courrier électronique", content: [`Email : ${process.env.REACT_APP_BASE_MAIL}` , "Réponse garantie sous 24h"] },
               {
                 title: "Horaires de visite",
                 content: [

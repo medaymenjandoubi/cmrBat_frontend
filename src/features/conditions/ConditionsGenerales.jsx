@@ -1,6 +1,6 @@
 // ConditionsGeneralesVentes.jsx
 import React from "react";
-import { Box, Container, Typography, Paper, Divider, Breadcrumbs, Link, Stack } from "@mui/material";
+import { Box, Container, Typography, Paper, Breadcrumbs, Link, Stack } from "@mui/material";
 import { motion } from "framer-motion";
 import NavigateNextIcon from "@mui/icons-material/NavigateNext";
 

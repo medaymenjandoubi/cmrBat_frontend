@@ -1,6 +1,6 @@
 // CGUPage.jsx
 import React from "react";
-import { Box, Typography, Paper, Container, Divider, Breadcrumbs, Link, Stack } from "@mui/material";
+import { Box, Typography, Paper, Container, Breadcrumbs, Link, Stack } from "@mui/material";
 import { motion } from "framer-motion";
 import NavigateNextIcon from "@mui/icons-material/NavigateNext";
 

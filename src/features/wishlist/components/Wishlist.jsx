@@ -13,8 +13,6 @@ import {
 import ArrowBackIcon from "@mui/icons-material/ArrowBack";
 import { useDispatch, useSelector } from "react-redux";
 import {
-  createWishlistItemAsync,
-  deleteWishlistItemByIdAsync,
   resetWishlistFetchStatus,
   resetWishlistItemAddStatus,
   resetWishlistItemDeleteStatus,
@@ -57,9 +55,6 @@ export const Wishlist = () => {
   const [editIndex, setEditIndex] = useState(-1);
   const [editValue, setEditValue] = useState("");
   const {
-    register,
-    handleSubmit,
-    watch,
     formState: { errors },
   } = useForm();
 
@@ -67,18 +62,6 @@ export const Wishlist = () => {
   const is1130 = useMediaQuery(theme.breakpoints.down(1130));
   const is642 = useMediaQuery(theme.breakpoints.down(642));
   const is480 = useMediaQuery(theme.breakpoints.down(480));
-
-  const handleAddRemoveFromWishlist = (e, productId) => {
-    if (e.target.checked) {
-      const data = { user: loggedInUser?._id, product: productId };
-      dispatch(createWishlistItemAsync(data));
-    } else if (!e.target.checked) {
-      const index = wishlistItems.findIndex(
-        (item) => item.product._id === productId
-      );
-      dispatch(deleteWishlistItemByIdAsync(wishlistItems[index]._id));
-    }
-  };
 
   useEffect(() => {
     window.scrollTo({

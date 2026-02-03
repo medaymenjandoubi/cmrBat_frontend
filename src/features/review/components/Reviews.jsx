@@ -1,15 +1,13 @@
 import {
   Button,
-  IconButton,
   LinearProgress,
-  Pagination,
   Rating,
   Stack,
   TextField,
   Typography,
   useMediaQuery,
 } from "@mui/material";
-import React, { useEffect, useRef, useState } from "react";
+import React, { useEffect, useState } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import {
   createReviewAsync,
@@ -30,7 +28,6 @@ import { toast } from "react-toastify";
 import CreateIcon from "@mui/icons-material/Create";
 import { MotionConfig, motion } from "framer-motion";
 import { useTheme } from "@mui/material";
-import CloseIcon from "@mui/icons-material/Close";
 
 export const Reviews = ({ productId, averageRating }) => {
   const dispatch = useDispatch();
@@ -44,7 +41,6 @@ export const Reviews = ({ productId, averageRating }) => {
   } = useForm();
   const loggedInUser = useSelector(selectLoggedInUser);
   const reviewStatus = useSelector(selectReviewStatus);
-  const ref = useRef(null);
 
   const reviewAddStatus = useSelector(selectReviewAddStatus);
   const reviewDeleteStatus = useSelector(selectReviewDeleteStatus);

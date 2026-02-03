@@ -1,29 +1,24 @@
-import React, { useEffect, useState } from "react";
+import React, { useEffect } from "react";
 import {
   Avatar,
   Box,
-  Button,
   Stack,
   Typography,
   useTheme,
-  TextField,
   useMediaQuery,
   Paper,
 } from "@mui/material";
 import { useDispatch, useSelector } from "react-redux";
 import { useForm } from "react-hook-form";
-import { LoadingButton } from "@mui/lab";
 import { toast } from "react-toastify";
 import { motion } from "framer-motion";
 
 import {
-  addAddressAsync,
   resetAddressAddStatus,
   resetAddressDeleteStatus,
   resetAddressUpdateStatus,
   selectAddressAddStatus,
   selectAddressDeleteStatus,
-  selectAddressStatus,
   selectAddressUpdateStatus,
   selectAddresses,
 } from "../../address/AddressSlice";
@@ -41,16 +36,11 @@ const palette = {
 export const UserProfile = () => {
   const dispatch = useDispatch();
   const {
-    register,
-    handleSubmit,
-    reset,
     formState: { errors },
   } = useForm();
-  const status = useSelector(selectAddressStatus);
   const userInfo = useSelector(selectUserInfo);
   const addresses = useSelector(selectAddresses);
   const theme = useTheme();
-  const [addAddress, setAddAddress] = useState(false);
 
   const addressAddStatus = useSelector(selectAddressAddStatus);
   const addressUpdateStatus = useSelector(selectAddressUpdateStatus);
@@ -85,13 +75,6 @@ export const UserProfile = () => {
       dispatch(resetAddressDeleteStatus());
     };
   }, [dispatch]);
-
-  const handleAddAddress = (data) => {
-    const address = { ...data, user: userInfo._id };
-    dispatch(addAddressAsync(address));
-    setAddAddress(false);
-    reset();
-  };
 
   return (
     <Box
@@ -172,69 +155,6 @@ export const UserProfile = () => {
                 Vous n’avez pas encore ajouté d’adresse.
               </Typography>
             )}
-
-            {/* {!addAddress ? (
-              <Button
-                variant="contained"
-                sx={{
-                  alignSelf: "flex-start",
-                  background: palette.bronze,
-                  "&:hover": { background: palette.clay },
-                  px: 3,
-                  py: 1,
-                  fontWeight: 600,
-                  textTransform: "none",
-                  borderRadius: 2,
-                  transition: "all 0.3s ease",
-                }}
-                onClick={() => setAddAddress(true)}
-              >
-                Ajouter une adresse
-              </Button>
-            ) : (
-              <Box
-                component="form"
-                onSubmit={handleSubmit(handleAddAddress)}
-                display="flex"
-                flexDirection="column"
-                gap={1.5}
-              >
-                <TextField
-                  size="small"
-                  label="Adresse"
-                  {...register("street", { required: true })}
-                  fullWidth
-                />
-                <TextField
-                  size="small"
-                  label="Ville"
-                  {...register("city", { required: true })}
-                  fullWidth
-                />
-                <TextField
-                  size="small"
-                  label="Code postal"
-                  {...register("postalCode", { required: true })}
-                  fullWidth
-                />
-
-                <LoadingButton
-                  type="submit"
-                  variant="contained"
-                  loading={status === "loading"}
-                  sx={{
-                    background: palette.clay,
-                    "&:hover": { background: palette.bronze },
-                    mt: 1,
-                    fontWeight: 600,
-                    textTransform: "none",
-                    borderRadius: 2,
-                  }}
-                >
-                  Enregistrer
-                </LoadingButton>
-              </Box>
-            )} */}
           </Stack>
         </Paper>
       </Stack>

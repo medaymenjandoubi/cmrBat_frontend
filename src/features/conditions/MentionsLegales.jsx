@@ -1,6 +1,6 @@
 // MentionsLegales.jsx
 import React from "react";
-import { Box, Typography, Paper, Container, Stack, Breadcrumbs, Link, Divider } from "@mui/material";
+import { Box, Typography, Paper, Container, Stack, Breadcrumbs, Link} from "@mui/material";
 import { motion } from "framer-motion";
 import NavigateNextIcon from "@mui/icons-material/NavigateNext";
 import { Navbar } from "../navigation/components/Navbar";
@@ -54,14 +54,14 @@ Nationalité française`,
         },
         {
             title: "Contact",
-            content: `Email : info@cmrbat.fr  
-Téléphone : 01 23 45 67 89  
-Site : www.cmrbat.fr`,
+            content: `Email : ${process.env.REACT_APP_BASE_MAIL}
+Téléphone : ${process.env.REACT_APP_BASE_NUMBER}
+Site : ${process.env.REACT_APP_BASE_SITE}`,
         },
         {
             title: "Hébergement",
-            content: `WordPress.com (Automattic Inc.)  
-60 29th Street #343, San Francisco, CA 94110, États-Unis`,
+            content: `Namecheap, Inc.  
+4600 East Washington Street, Suite 305, Phoenix, AZ 85034, USA`,
         },
     ];
 

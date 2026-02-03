@@ -11,10 +11,6 @@ import {
 } from "../../products/ProductSlice";
 import {
   Button,
-  FormControl,
-  InputLabel,
-  MenuItem,
-  Select,
   Stack,
   TextField,
   Typography,
@@ -22,8 +18,6 @@ import {
   useTheme,
 } from "@mui/material";
 import { useForm } from "react-hook-form";
-import { selectBrands } from "../../brands/BrandSlice";
-import { selectCategories } from "../../categories/CategoriesSlice";
 import { toast } from "react-toastify";
 import { axiosi } from "../../../config/axios";
 import Resizer from "react-image-file-resizer";
@@ -33,15 +27,12 @@ export const ProductUpdate = () => {
   const {
     register,
     handleSubmit,
-    watch,
     formState: { errors },
   } = useForm();
 
   const { id } = useParams();
   const dispatch = useDispatch();
   const selectedProduct = useSelector(selectSelectedProduct);
-  const brands = useSelector(selectBrands);
-  const categories = useSelector(selectCategories);
   const productUpdateStatus = useSelector(selectProductUpdateStatus);
   const navigate = useNavigate();
   const theme = useTheme();

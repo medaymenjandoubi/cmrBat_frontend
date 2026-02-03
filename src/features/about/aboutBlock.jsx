@@ -1,10 +1,10 @@
 // AboutBlock.jsx
 import React from "react";
-import { Box, Container, Typography, Grid, Card, Button, useMediaQuery, useTheme } from "@mui/material";
+import { Box, Container, Typography, Grid, Card, Button } from "@mui/material";
 import { motion } from "framer-motion";
 import { useNavigate } from "react-router-dom";
 import CountUp from "react-countup";
-import { discuPlan, mesureBois } from "../../assets";
+import { discuPlan, aboutus } from "../../assets";
 import EngineeringIcon from "@mui/icons-material/Engineering";
 import PeopleIcon from "@mui/icons-material/People";
 import LocationOnIcon from "@mui/icons-material/LocationOn";
@@ -39,8 +39,6 @@ const FloatingCircle = ({ size = 50, x, y, color = palette.accent + "33", delay 
 );
 
 export const AboutBlock = () => {
-  const theme = useTheme();
-  const isMobile = useMediaQuery(theme.breakpoints.down("md"));
   const navigate = useNavigate();
 
   const parcours = [
@@ -107,7 +105,7 @@ export const AboutBlock = () => {
                 <Box sx={{
                   height: 350,
                   borderRadius: 4,
-                  backgroundImage: `url(${mesureBois})`,
+                  backgroundImage: `url(${aboutus})`,
                   backgroundSize: "cover",
                   backgroundPosition: "center",
                   boxShadow: "0 20px 50px rgba(0,0,0,0.15)",
