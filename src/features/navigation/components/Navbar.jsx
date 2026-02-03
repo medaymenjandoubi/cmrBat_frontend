@@ -83,10 +83,9 @@ export const Navbar = () => {
           >
             <Box
               sx={{
-                width: 42,
-                height: 42,
+                width: 80,
+                height: 80,
                 borderRadius: 2,
-                backgroundColor: palette.primary,
                 display: "flex",
                 alignItems: "center",
                 justifyContent: "center",
@@ -98,9 +97,9 @@ export const Navbar = () => {
                 src={logo}
                 alt="Logo"
                 sx={{
-                  width: "70%",
-                  height: "70%",
-                  objectFit: "contain",
+                  width: "100%",
+                  height: "100%",
+                  objectFit: "cover",
                   display: "block",
                 }}
               />
